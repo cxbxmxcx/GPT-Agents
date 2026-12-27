@@ -1,5 +1,7 @@
 # GPT-Agents (AI Agents In Action): Exploring the World of AI Agents and Assistants
 
+> **Free video courses:** [AI Agents Explained for Students](https://micheal-lanham.com/courses/ai-agents-explained-for-students/) (starts 1 January 2027) and [Learn AI Filmmaking](https://micheal-lanham.com/courses/learn-ai-filmmaking/), on YouTube at [The Bearded AI Guy](https://www.youtube.com/@bearded-ai-guy).
+
 ## About the Book
 "AI Agents in Action," published by Manning Publications, is an insightful exploration into the world of large language model-empowered agents and assistants, focusing on AI Agents powered by large language models. This book offers a comprehensive guide to understanding, developing, and utilizing GPT agents in the realm of AI and machine learning.
 
